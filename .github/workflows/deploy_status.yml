@@ -21,7 +21,7 @@ jobs:
       # the action that is already on master and never code from the pull
       # request. Do not add a ref, and do not change the trigger to
       # pull_request: the next step has the GitHub App's private key.
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
       - name: Deploy Status Action

@@ -40,7 +40,7 @@ jobs:
       # The two dobby refs must stay the same: the action runs the code that
       # this step checks out
       - name: Checkout action
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           repository: "simplybusiness/dobby"
           ref: "v4"
