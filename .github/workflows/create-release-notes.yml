@@ -18,7 +18,7 @@ jobs:
       statuses: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
       - name: Snapshot existing commit statuses
@@ -60,7 +60,7 @@ jobs:
       released: ${{ steps.tag.outputs.released }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
       - name: Get the version from package.json
@@ -150,7 +150,7 @@ jobs:
       contents: write
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
       - name: Move major version tag
